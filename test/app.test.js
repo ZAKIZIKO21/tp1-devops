@@ -24,7 +24,7 @@ test('/health répond 200 et ok', () => {
 test('/add?a=2&b=3 répond 5', () => {
   const r = handle('/add?a=2&b=3');
   assert.strictEqual(r.status, 200);
-  assert.strictEqual(r.body.result, 6);
+  assert.strictEqual(r.body.result, 5);
 });
 
 test('/add sans paramètres répond 400', () => {
